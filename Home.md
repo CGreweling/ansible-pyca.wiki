@@ -1,4 +1,7 @@
-This Ansible Script is for a Intel Nuc with Intel Kaby Lake.
+This Ansible Script is for a Opencast Capture Agent with pyca.
+
+For the Branch ocp-nuc-fedora:
+It is for an Intel kybe lake and can use the intel Hardware encoding.
 
 Steps:
 Install Fedora 28
